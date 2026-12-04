@@ -1,4 +1,7 @@
-# Callsy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="Callsy: My fork of a calling app, set up as a Turborepo monorepo." src=".github/readme/hero-light.svg">
+</picture>
 
 My fork of [HouseOfTheDevs/Callsy](https://github.com/HouseOfTheDevs/Callsy), an early-stage calling app set up as a Turborepo monorepo.
 
